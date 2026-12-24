@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/tanvisingh20073004-star/LeetCode-Solutions/tree/master/0007-reverse-integer) |
 | [0231-power-of-two](https://github.com/tanvisingh20073004-star/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/tanvisingh20073004-star/LeetCode-Solutions/tree/master/0326-power-of-three) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -25,4 +26,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0231-power-of-two](https://github.com/tanvisingh20073004-star/LeetCode-Solutions/tree/master/0231-power-of-two) |
+| [0326-power-of-three](https://github.com/tanvisingh20073004-star/LeetCode-Solutions/tree/master/0326-power-of-three) |
 <!---LeetCode Topics End-->
